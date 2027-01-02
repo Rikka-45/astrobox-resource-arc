@@ -1,0 +1,51 @@
+{
+ "item": {
+  "id": "arc",
+  "restype": "canopus",
+  "name": "ARCADE 街机",
+  "description": "- NeoGeo（M68K + NeoGeo VDP）核心，ARCZ 容器直读\n- 配合 Simulator sync 插件把 zip 自动转 ARCZ 再装\n- 默认 auto skip 3，帧跳过可在设置页调\n- 只读 9 Pro（3.1.190）\n\n仅供小米手环 9 Pro（中国大陆版）3.1.190 使用，其他机型/固件无法加载。安装后需在 Canopus 管理器里 Run 激活并重启。",
+  "preview": [
+   "media/preview-1.png",
+   "media/preview-2.png",
+   "media/preview-3.png",
+   "media/preview-4.png"
+  ],
+  "icon": "media/icon.png",
+  "cover": "media/cover.png",
+  "author": [
+   {
+    "name": "Rikkaqwq",
+    "bindABAccount": true
+   }
+  ]
+ },
+ "links": [
+  {
+   "icon": "github-logo",
+   "title": "问题反馈",
+   "url": "https://github.com/Rikkaqwq"
+  }
+ ],
+ "downloads": {
+  "xmb9p": {
+   "version": "0.4.16",
+   "file_name": "downloads/arc-0.4.16-norom-9pro.canopus",
+   "versionCode": 416,
+   "canopus": {
+    "abi": 2,
+    "targets": [
+     "xiaomi-band-9-pro-3.1.190"
+    ]
+   },
+   "updatelogs": [
+    {
+     "version": "0.4.16",
+     "content": "v0.4.16\n- 免费发布版"
+    }
+   ]
+  }
+ },
+ "ext": {
+  "enableAstroBoxCreatorFeatures": true
+ }
+}
